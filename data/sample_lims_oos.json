@@ -1,0 +1,14 @@
+[
+  {
+    "instrument_id": "HPLC-04",
+    "batch_lot": "LOT-2026-881",
+    "severity": "MAJOR",
+    "description": "Assay purity result 94.1% below OOS specification limit (95.0%)."
+  },
+  {
+    "instrument_id": "TOC-02",
+    "batch_lot": "LOT-2026-882",
+    "severity": "CRITICAL",
+    "description": "WFI loop TOC reading 620 ppb exceeded 500 ppb alert/action threshold."
+  }
+]

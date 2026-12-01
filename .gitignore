@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+*.db
+backups/
+.pytest_cache/
+artifacts/csa_junit.xml
+artifacts/valid_rows.json
+artifacts/rejected_rows.csv

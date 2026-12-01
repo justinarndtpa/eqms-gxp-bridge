@@ -1,0 +1,5 @@
+record_number,title,owner_username,severity,created_at
+CAPA-2025-0101,Update HPLC-04 SOP for column flush,j_engineer,MAJOR,2026-10-12T14:00:00Z
+CAPA-2025-0102,,j_engineer,MINOR,2026-10-13T09:30:00Z
+CAPA-2025-0103,Retrain QC analysts on TOC-02,ghost_user,HIGH,not-a-date
+CAPA-2025-0104,Remediate LabX balance audit trail review,j_engineer,CRITICAL,2026-10-15T11:15:00Z

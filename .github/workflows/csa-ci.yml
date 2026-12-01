@@ -1,0 +1,25 @@
+name: FDA CSA Validation & DR CI
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  csa-validation:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install dependencies
+        run: pip install -e ".[dev]"
+      - name: Run CSA pytest suite & generate Traceability Matrix
+        run: python scripts/generate_csa_pack.py
+      - name: Upload CSA Evidence Artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: csa-validation-evidence
+          path: artifacts/CSA_Traceability_Matrix.md
